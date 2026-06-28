@@ -1,0 +1,266 @@
+.perfil {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.perfil img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+nav a, #toggleTheme {
+  transition: 0.3s;
+}
+
+nav a:hover, #toggleTheme:hover {
+  opacity: 0.7;
+  transform: translateY(-2px);
+}
+
+#toggleTheme {
+  background: #ffffff;
+  color: #000;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+#toggleTheme {
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* botão tema */
+#toggleTheme {
+  margin-left: 20px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#toggleTheme:hover {
+  background: #ddd;
+  transform: scale(1.05);
+}
+
+body.dark #toggleTheme {
+  background: #333;
+  color: #fff;
+}
+body.dark #toggleTheme:hover {
+  background: #444;
+}
+
+/*RESET BÁSICO*/
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  transition: 0.3s;
+}
+
+/*TEMA CLARO*/
+body {
+  background: #f5f5f5;
+  color: #222;
+}
+
+/*TEMA ESCURO*/
+body.dark {
+  background: #121212;
+  color: #f5f5f5;
+}
+
+/* NAVBAR MODERNA*/
+nav {
+  position: sticky;
+  top: 0;
+  background: rgba(0,0,0,0.85);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+
+/* ===== SEÇÕES ===== */
+section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ajuste no tema escuro */
+body.dark section {
+  background: #1e1e1e;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.skills-container span {
+  background: #333;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+
+/* SKILLS */
+/* efeito hover */
+.skills-container span:hover {
+  background: #555;
+  transform: scale(1.05);
+}
+body.dark .skills-container span {
+  background: #444;
+}
+
+body.dark .skills-container span:hover {
+  background: #666;
+}
+
+/*PORTIFOLIO GIT*/
+.github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  background: #333;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.github-link img {
+  width: 20px;
+  height: 20px;
+}
+
+.github-link:hover {
+  background: #555;
+  transform: translateY(-2px);
+}
+body.dark .github-link {
+  background: #222;
+}
+
+body.dark .github-link:hover {
+  background: #444;
+}
+
+.contatos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.contato-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 14px;
+  border-radius: 8px;
+
+  background: #f1f1f1;
+  color: #333;
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+/* hover padrão */
+.contato-item:hover {
+  background: #e0e0e0;
+}
+
+/* destaque do Instagram */
+.contato-item.instagram {
+  background: #E1306C;
+  color: white;
+}
+
+.contato-item.instagram:hover {
+  background: #c72c5c;
+}
+
+/*Forms*/
+form {
+  max-width: 400px;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+}
+
+button {
+  background: #0077cc;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #005fa3;
+}
+#mensagemStatus {
+  margin-top: 15px;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 8px;
+  display: none;
+}
+
+#mensagemStatus.sucesso {
+  display: block;
+  background: #d4edda;
+  color: #155724;
+}
+
+#mensagemStatus.erro {
+  display: block;
+  background: #f8d7da;
+  color: #721c24;
+}
